@@ -14,7 +14,7 @@
 ### 🚀 About me
 
 - 🎓 **BS in Information Systems Engineering** — UTN, Facultad Regional Córdoba (2023 – 2027)
-- 🖥️ Portfolio: [brisa-diaz-portfolio.vercel.app](https://brisa-diaz-portfolio.vercel.app/)
+- 🖥️ Portfolio: [brisa-diaz.vercel.app](https://brisa-diaz.vercel.app/)
 - 📄 Resume: [Download PDF](https://docs.google.com/document/export?format=pdf&id=1KPVRzaz7E0MqQNtPN9q5twgas_qIf-Le3v0VfFhU1A0)
 - ✉️ Contact: [brisaabigaildiaz2000@gmail.com](mailto:brisaabigaildiaz2000@gmail.com)
 
